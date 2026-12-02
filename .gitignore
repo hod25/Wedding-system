@@ -76,3 +76,11 @@ node_modules/
 __pycache__/
 build/
 dist/
+
+# Real guest data: never commit (names + phone numbers)
+*.xlsx
+*.csv
+!wedding_guests_template.xlsx
+!wedding_invitation_system/test_import.xlsx
+!wedding_invitation_system/test_import.csv
+send_invitations.html
